@@ -1,0 +1,27 @@
+{
+  "name": "setup-fama",
+  "version": "1.0.0",
+  "description": "Setup fama - A unified cross-language code formatter",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "ncc build index.ts --license licenses.txt",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "fama",
+    "formatter",
+    "github-actions"
+  ],
+  "author": "AkaraChen",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.1",
+    "@actions/exec": "^1.1.1",
+    "@actions/tool-cache": "^2.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.16",
+    "@vercel/ncc": "^0.38.1",
+    "typescript": "^5.3.3"
+  }
+}

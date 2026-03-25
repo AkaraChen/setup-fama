@@ -1,0 +1,16 @@
+name: 'Setup Fama'
+description: 'Install fama - A unified cross-language code formatter'
+author: 'AkaraChen'
+branding:
+  icon: 'code'
+  color: 'blue'
+
+inputs:
+  version:
+    description: 'Version of fama to install (e.g., v0.1.0, latest). Defaults to latest'
+    required: false
+    default: 'latest'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
